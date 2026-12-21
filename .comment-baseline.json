@@ -1,0 +1,8 @@
+{
+  "files": {
+    "src/main.py": 8,
+    "tests/test_main.py": 2
+  },
+  "exclude": [],
+  "audited": []
+}
